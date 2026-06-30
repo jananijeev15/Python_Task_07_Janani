@@ -1,0 +1,16 @@
+===========================================================================
+EMPLOYEE MANAGEMENT SYSTEM - DATA EXPORT
+Export Date: 2026-06-30 18:14:13
+===========================================================================
+
+ID       Name                 Department      Designation     Salary    
+---------------------------------------------------------------------------
+101      Soham                IT              Developer       ₹50000.00 
+102      Rahul                HR              Manager         ₹65000.00 
+104      Amit                 IT              Senior Developer ₹75000.00 
+105      Neha                 Marketing       Coordinator     ₹45000.00 
+1        janani               cse             student         ₹200000.00
+2        denzil               CS              Digital Marketing ₹30000.00 
+
+===========================================================================
+Total Employees: 6
